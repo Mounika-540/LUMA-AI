@@ -1,0 +1,6 @@
+{
+  "name": "LUMI AI",
+  "description": "LUMI AI — Your Interactive 3D Thinking Companion with real-time Three.js reactions, voice conversation, specialized thinking modes, and saved chat history.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}
